@@ -1,0 +1,13 @@
+.contenedor {
+text-align: center;
+margin-top: 50px;
+}
+h1 {
+color: #1976d2;
+font-family: Arial, sans-serif;
+}
+img {
+width: 200px;
+border-radius: 12px;
+margin-top: 20px;
+}
